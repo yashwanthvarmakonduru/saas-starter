@@ -4,3 +4,4 @@ export const healthCheck = pgTable("health_check", {
   id: text("id").primaryKey(),
   createdAt: timestamp("created_at").defaultNow().notNull(),
 });
+export * from "./auth-schema";
